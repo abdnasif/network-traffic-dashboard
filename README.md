@@ -8,6 +8,27 @@ The dashboard analyzes network traffic behavior using the UNSW-NB15 dataset and 
 The goal of this project is to explore network traffic patterns, identify suspicious behavior, and present meaningful analytics in a clean and understandable way without using machine learning models.
 
 ---
+## Dashboard Preview
+
+### Main Dashboard
+![Main Dashboard](screenshots/dashboard1.png)
+
+---
+
+### Traffic Analysis
+![Traffic Analysis](screenshots/dashboard2.png)
+
+---
+
+### Interactive Filters
+![Filters](screenshots/filter.png)
+
+---
+
+### Key Insights
+![Insights](screenshots/insights.png)
+
+---
 
 ## Project Objectives
 
